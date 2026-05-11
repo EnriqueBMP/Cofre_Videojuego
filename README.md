@@ -81,23 +81,6 @@ Log generado en: `results/logs/race_condition.log`
 
 ---
 
-## Estructura del proyecto
-
-```
-project/
-├── Makefile
-├── README.md
-├── src/
-│   ├── servidor.c
-│   ├── cliente.c
-│   └── race_condition.c
-├── scripts/
-│   └── (scripts de demo)
-└── results/
-    ├── logs/
-    ├── tables/
-    └── screenshots/
-```
 
 ---
 
@@ -108,3 +91,4 @@ project/
 **Módulo 2:**
 - Sin mutex: el valor final difiere del esperado (race condition).
 - Con mutex: el valor final es exactamente el esperado.
+# Cofre_Videojuego
