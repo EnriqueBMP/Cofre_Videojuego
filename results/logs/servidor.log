@@ -1,0 +1,26 @@
+[14:26:34] Servidor iniciado en 127.0.0.1:5000
+[14:26:34] Cofre inicial: {oro=100, plata=200, gemas=50}
+[14:27:00] Cliente #1 conectado (fd=5)
+[14:27:00] Cliente #1 | cmd='CONSULTAR 0 oro' | resp='ESTADO cofre={oro=100,plata=200,gemas=50} ops_totales=0'
+[14:27:00] Cliente #2 conectado (fd=6)
+[14:27:00] Cliente #2 | cmd='TOMAR 20 oro' | resp='OK TOMAR 20 oro | cofre={oro=80,plata=200,gemas=50}'
+[14:27:00] Cliente #3 conectado (fd=5)
+[14:27:00] Cliente #3 | cmd='TOMAR 50 plata' | resp='OK TOMAR 50 plata | cofre={oro=80,plata=150,gemas=50}'
+[14:27:00] Cliente #4 conectado (fd=6)
+[14:27:00] Cliente #4 | cmd='DEPOSITAR 5 gemas' | resp='OK DEPOSITAR 5 gemas | cofre={oro=80,plata=150,gemas=55}'
+[14:27:00] Cliente #5 conectado (fd=5)
+[14:27:00] Cliente #5 | cmd='TOMAR 5 oro' | resp='OK TOMAR 5 oro | cofre={oro=75,plata=150,gemas=55}'
+[14:27:00] Cliente #6 conectado (fd=6)
+[14:27:00] Cliente #6 | cmd='TOMAR 5 oro' | resp='OK TOMAR 5 oro | cofre={oro=70,plata=150,gemas=55}'
+[14:27:00] Cliente #7 conectado (fd=5)
+[14:27:00] Cliente #7 | cmd='TOMAR 5 oro' | resp='OK TOMAR 5 oro | cofre={oro=65,plata=150,gemas=55}'
+[14:27:00] Cliente #8 conectado (fd=6)
+[14:27:00] Cliente #8 | cmd='TOMAR 5 oro' | resp='OK TOMAR 5 oro | cofre={oro=60,plata=150,gemas=55}'
+[14:27:00] Cliente #9 conectado (fd=5)
+[14:27:00] Cliente #9 | cmd='TOMAR 5 oro' | resp='OK TOMAR 5 oro | cofre={oro=55,plata=150,gemas=55}'
+[14:27:00] Cliente #10 conectado (fd=6)
+[14:27:00] Cliente #10 | cmd='TOMAR 5 oro' | resp='OK TOMAR 5 oro | cofre={oro=50,plata=150,gemas=55}'
+[14:27:00] Cliente #11 conectado (fd=7)
+[14:27:00] Cliente #11 | cmd='CONSULTAR 0 oro' | resp='ESTADO cofre={oro=50,plata=150,gemas=55} ops_totales=9'
+[14:27:00] Cliente #12 conectado (fd=5)
+[14:27:00] Cliente #12 | cmd='TOMAR 9999 plata' | resp='FALLO sin recursos de plata (disponible=150)'

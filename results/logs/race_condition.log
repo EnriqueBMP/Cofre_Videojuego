@@ -1,0 +1,13 @@
+EXPERIMENTO: Condicion de Carrera
+valor_inicial=10000
+
+=== SIN MUTEX  (race condition) ===
+hilos=8 ops_por_hilo=1000 total_ops=8000
+esperado=2000 real=2000 diferencia=0
+
+=== CON MUTEX  (sincronizado) ===
+hilos=8 ops_por_hilo=1000 total_ops=8000
+esperado=2000 real=2000 diferencia=0
+
+--- RESUMEN ---
+sin_mutex=2000 con_mutex=2000
